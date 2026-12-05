@@ -4,7 +4,7 @@ This demo shows Voisace noise reduction suppressing background noise while keepi
 
 ## Quick Links
 
-[Voisace](https://www.voisace.com)
+[Watch on YouTube](https://www.youtube.com/watch?v=Pz33XGDeKNI) | [Voisace](https://www.voisace.com)
 
 ## What To Look For
 
@@ -22,6 +22,10 @@ This demo shows Voisace noise reduction suppressing background noise while keepi
 | Orientation | Portrait |
 | Source file | czech_1_noise_03_007447_snr0dB_Czech_Portrait_BeforeAfter.mp4 |
 | Asset ID | VLIB-D13F1F49CA |
+
+## Video
+
+The public demo is available here: https://www.youtube.com/watch?v=Pz33XGDeKNI
 
 ## Publishing
 
