@@ -39,6 +39,7 @@ Generated: 2026-06-27 15:14:58
 
 ## VAMP Demo Archive
 
+- 2026-12-09: [Voisace Noise Reduction Demo - Dutch Bus Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VLIB-84B8BB2F59-Voisace_Noise_Reduction_Demo_-_Dutch_Bus_Noise.md) - `VLIB-84B8BB2F59`
 - 2026-12-08: [Voisace Noise Reduction Demo - Russian Real-world Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VIN-2FA6A50DCD-Voisace_Noise_Reduction_Demo_-_Russian_Real-world_Noise.md) - `VIN-2FA6A50DCD`
 - 2026-12-07: [Voisace Noise Reduction Demo - Arabic Bus Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VLIB-02DA235CE7-Voisace_Noise_Reduction_Demo_-_Arabic_Bus_Noise.md) - `VLIB-02DA235CE7`
 - 2026-12-06: [Voisace Noise Reduction Demo - Finnish Bus Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VLIB-0EB5DE160E-Voisace_Noise_Reduction_Demo_-_Finnish_Bus_Noise.md) - `VLIB-0EB5DE160E`
