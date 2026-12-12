@@ -2,7 +2,7 @@
 
 Compare speech against traffic, wind and public transport noise. Listen for consonants during noise bursts and changes in the voice between words.
 
-**Explore VOISACE:** [Try the free audio processing demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=noise_reduction_readme) · [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=noise_reduction_readme) · [Request an engineering evaluation or quote](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=noise_reduction_readme)
+**Explore VOISACE:** [Try the free audio processing demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=noise_reduction_readme) · [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=noise_reduction_readme) · [Request an engineering evaluation or quote](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=noise_reduction_readme&requestType=audio-sample-processing&subject=Speech%20noise%20reduction%20evaluation#eval-form)
 
 <!-- VAMP_REPOSITORY_COVER_START -->
 <p align="center">
@@ -21,11 +21,18 @@ Compare speech against traffic, wind and public transport noise. Listen for cons
 | [Spanish Wind Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VIN-B4DAA1ECFA-Voisace_Noise_Reduction_Demo_-_Spanish_Wind_Noise.md) | 2026-12-10 |
 | [Dutch Bus Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VLIB-84B8BB2F59-Voisace_Noise_Reduction_Demo_-_Dutch_Bus_Noise.md) | 2026-12-09 |
 
+## Listen for speech quality under noise
+
+| Recording | What to compare at a fixed playback level |
+| --- | --- |
+| [Greek · bus](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VLIB-C5FC82802F-Voisace_Noise_Reduction_Demo_-_Greek_Bus_Noise.md) | Listen to the engine noise during a pause, then check the first syllable when speech resumes. |
+| [Spanish · wind](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VIN-B4DAA1ECFA-Voisace_Noise_Reduction_Demo_-_Spanish_Wind_Noise.md) | Replay a gust that overlaps speech. Check whether quiet consonants remain audible and the voice sounds natural. |
+
+Compare the original and processed segments within each recording. Note both residual noise and any loss of speech detail. A quieter pause alone cannot establish better intelligibility.
+
 ## Evaluate on your device
 
-Keep playback volume fixed. Check both noise suppression during pauses and speech quality when noise overlaps the speaker.
-
-These examples are qualitative. For an engineering assessment, share your processor, microphone layout, sample rate, latency budget and deployment environment. Reference the sample date and ID from the archive.
+[Request a noise reduction evaluation](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=noise_reduction_readme&requestType=audio-sample-processing&subject=Speech%20noise%20reduction%20evaluation#eval-form). Include a sample ID and timestamp, what you heard, and what you expected. For device integration, add the target processor, sample rate, microphone layout, noise source and typical operating conditions, and latency budget. Share only recordings you have permission to use.
 
 ## VAMP Demo Archive
 
