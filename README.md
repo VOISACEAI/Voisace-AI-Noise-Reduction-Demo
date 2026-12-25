@@ -36,6 +36,7 @@ Compare the original and processed segments within each recording. Note both res
 
 ## VAMP Demo Archive
 
+- 2026-12-25: [Voisace Noise Reduction Demo - Dutch Wind Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VLIB-CE1020A730-Voisace_Noise_Reduction_Demo_-_Dutch_Wind_Noise.md) - `VLIB-CE1020A730`
 - 2026-12-24: [Voisace Noise Reduction Demo - Russian Real-world Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VIN-AA88ECA429-Voisace_Noise_Reduction_Demo_-_Russian_Real-world_Noise.md) - `VIN-AA88ECA429`
 - 2026-12-23: [Voisace Noise Reduction Demo - Turkish Wind Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VIN-34F0D69D46-Voisace_Noise_Reduction_Demo_-_Turkish_Wind_Noise.md) - `VIN-34F0D69D46`
 - 2026-12-22: [Voisace Noise Reduction Demo - Arabic Bus Noise](https://github.com/VOISACEAI/Voisace-AI-Noise-Reduction-Demo/blob/main/demos/VLIB-4BB038320F-Voisace_Noise_Reduction_Demo_-_Arabic_Bus_Noise.md) - `VLIB-4BB038320F`
